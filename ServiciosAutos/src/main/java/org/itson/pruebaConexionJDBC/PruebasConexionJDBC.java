@@ -29,7 +29,8 @@ public class PruebasConexionJDBC {
     private static final Logger LOGGER = Logger.getLogger(PruebasConexionJDBC.class.getName());
     
     public static void main(String[] args) {
-        
+          System.out.println("Hecho en el taller de git");
+          
 //        IClientesDAO clientesDAO = new ClientesDAO();
 //        NuevoClienteDTO nuevoCliente = new NuevoClienteDTO(
 //                "John Wick",
