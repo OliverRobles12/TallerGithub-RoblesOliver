@@ -30,6 +30,10 @@ public class PruebasConexionJDBC {
     
     public static void main(String[] args) {
         
+        
+        System.out.println("HOLA MUNDO");
+        System.out.println("QUE TAL COMO ESTAS");
+        
 //        IClientesDAO clientesDAO = new ClientesDAO();
 //        NuevoClienteDTO nuevoCliente = new NuevoClienteDTO(
 //                "John Wick",
@@ -107,7 +111,7 @@ public class PruebasConexionJDBC {
         Menu menu = new Menu(clientesBO, automovilesBO);
         menu.setVisible(true);
 
-
+        
 //        IClientesDAO clientesDAO = new ClientesDAO();
 //        IClientesBO clientesBO = new ClientesBO(clientesDAO);
 //        CatalogoClientesFORM catalogoClientes = new CatalogoClientesFORM(clientesBO);
